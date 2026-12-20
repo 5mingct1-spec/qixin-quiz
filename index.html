@@ -34,31 +34,10 @@
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
 body{font-family:var(--sans);color:var(--ink);font-size:18px;line-height:1.6;min-height:100vh;
   background:radial-gradient(1200px 500px at 50% -10%, rgba(192,145,47,.08), transparent 60%), var(--paper)}
-.wrap{max-width:560px;margin:0 auto;padding:44px 20px 40px;text-align:center}
-.seal{width:84px;height:84px;margin:0 auto;border:2.5px solid var(--wine);border-radius:12px;color:#FAF7F0;background:var(--wine);
-  font-family:var(--serif);font-weight:700;font-size:31px;line-height:1.05;display:flex;flex-direction:column;
-  align-items:center;justify-content:center;transform:rotate(-3deg);box-shadow:0 2px 5px rgba(139,38,53,.14)}
-.eyebrow{margin-top:24px;color:var(--gold);font-family:var(--serif);letter-spacing:.5em;padding-left:.5em;font-size:15px}
-h1{font-family:var(--serif);font-size:46px;letter-spacing:.08em;margin:8px 0 2px;line-height:1.2}
-.line{width:64px;height:2px;background:var(--gold);margin:14px auto}
-.sub{color:var(--ink-soft);font-size:18px;letter-spacing:.04em}
-.go{display:block;margin:28px auto 0;max-width:280px;padding:15px 10px;border-radius:12px;background:var(--ink);
-  color:#F7F2E6;text-decoration:none;font-size:21px;letter-spacing:.3em;text-indent:.3em}
-.go:active{transform:translateY(1px)}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <div class="seal"><span>起</span><span>信</span></div>
-  <div class="eyebrow">大乘經論 · 線上研習</div>
-  <h1>大乘起信論</h1>
-  <div class="line"></div>
-  <div class="sub">115 學年上學期・起信論期末考刷題</div>
-  <a class="go" id="go" href="#">開始刷題</a>
-
-</div>
 <script>
-  document.getElementById('go').href = QUIZ_URL;
   (function () { var f = document.createElement('iframe'); f.src = QUIZ_URL; f.title = '大乘起信論 · 期末刷題'; f.style.cssText = 'position:fixed;top:0;left:0;width:100%;height:100%;border:0;background:#FAF7F0'; document.body.innerHTML = ''; document.body.appendChild(f); })();
 </script>
 </body>
