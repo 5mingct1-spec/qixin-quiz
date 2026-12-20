@@ -45,17 +45,6 @@ h1{font-family:var(--serif);font-size:46px;letter-spacing:.08em;margin:8px 0 2px
 .go{display:block;margin:28px auto 0;max-width:280px;padding:15px 10px;border-radius:12px;background:var(--ink);
   color:#F7F2E6;text-decoration:none;font-size:21px;letter-spacing:.3em;text-indent:.3em}
 .go:active{transform:translateY(1px)}
-.box{margin-top:34px;text-align:left;background:var(--card);border:1px solid var(--line);border-top:3px solid var(--gold);
-  border-radius:16px;padding:20px 20px 16px}
-.box h2{font-family:var(--serif);font-size:21px;color:var(--ink);letter-spacing:.06em;margin-bottom:10px}
-.os{margin-top:12px}
-.os b{display:inline-block;font-size:15px;color:var(--wine);border:1px solid var(--wine);border-radius:999px;
-  padding:1px 10px;margin-bottom:6px;letter-spacing:.05em}
-.os ol{padding-left:1.4em;color:var(--ink-soft);font-size:17px}
-.os li{margin:3px 0}
-.os.mine{background:#F6EFDD;border-radius:12px;padding:10px 12px;margin-left:-12px;margin-right:-12px}
-.tip{display:none;margin-top:14px;font-size:16px;color:var(--wine);background:#FBF1F1;border-radius:10px;padding:10px 12px}
-.foot{margin-top:26px;color:var(--muted);font-size:14px;letter-spacing:.06em}
 </style>
 </head>
 <body>
@@ -67,36 +56,9 @@ h1{font-family:var(--serif);font-size:46px;letter-spacing:.08em;margin:8px 0 2px
   <div class="sub">115 學年上學期・起信論期末考刷題</div>
   <a class="go" id="go" href="#">開始刷題</a>
 
-  <div class="box">
-    <h2>把刷題放到手機主畫面</h2>
-    <div class="tip" id="tip-inapp">你現在是在 LINE 或其他 App 裡開啟。請先點右上角（或右下角）的選單，選「用預設瀏覽器開啟」，再照下面的步驟加入主畫面。</div>
-    <div class="os" id="os-ios">
-      <b>iPhone／iPad</b>
-      <ol>
-        <li>用 Safari 開啟這個網頁</li>
-        <li>點下方的「分享」按鈕（方框加向上箭頭）</li>
-        <li>選「加入主畫面」，再按「新增」</li>
-      </ol>
-    </div>
-    <div class="os" id="os-android">
-      <b>Android</b>
-      <ol>
-        <li>用 Chrome 開啟這個網頁</li>
-        <li>點右上角的「⋮」</li>
-        <li>選「加到主畫面」或「安裝應用程式」，再按「新增」</li>
-      </ol>
-    </div>
-  </div>
-  <div class="foot">之後點主畫面上的「起信論刷題」圖示，就會直接開始刷題</div>
 </div>
 <script>
   document.getElementById('go').href = QUIZ_URL;
-  var ua = navigator.userAgent || '';
-  var isIOS = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-  var isAndroid = /Android/.test(ua);
-  if (isIOS) document.getElementById('os-ios').classList.add('mine');
-  if (isAndroid) document.getElementById('os-android').classList.add('mine');
-  if (/\bLine\/|FBAN|FBAV|Instagram|MicroMessenger/i.test(ua)) document.getElementById('tip-inapp').style.display = 'block';
 </script>
 </body>
 </html>
